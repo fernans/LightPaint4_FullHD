@@ -1,0 +1,16 @@
+
+
+
+
+
+
+
+function aiMain.onReady()
+
+
+
+
+
+log.message("extern onReady")
+
+end

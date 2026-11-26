@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<?xml-stylesheet type="text/xsl" href="main.xsl"?>
+
+<ExportReport name="main" Compress_Size="608" UnCompress_Size="1247" FileCount="4" >
+	<Resource Name="Games" Compress_Size="66" UnCompress_Size="151" FileCount="1" >
+		<File Name="hola" UnCompress_Size="151" Compress_Size="66" Extension="gam" />
+	</Resource>
+	<Resource Name="AIModels" Compress_Size="33" UnCompress_Size="47" FileCount="1" >
+		<File Name="holaMain" UnCompress_Size="47" Compress_Size="33" Extension="aim" />
+	</Resource>
+	<Resource Name="Scripts" Compress_Size="153" UnCompress_Size="216" FileCount="1" >
+		<File Name="holaMain_Handler_onInit" UnCompress_Size="216" Compress_Size="153" Extension="lub" />
+	</Resource>
+	<Resource Name="Scenes" Compress_Size="356" UnCompress_Size="833" FileCount="1" >
+		<File Name="hola" UnCompress_Size="833" Compress_Size="356" Extension="scn" />
+	</Resource>
+</ExportReport>

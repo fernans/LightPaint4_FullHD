@@ -1,0 +1,137 @@
+[02/07 12:32:31] ... Processor 0 :
+[02/07 12:32:31] ... Processor Type : Intel(R) Core(TM)2 Duo CPU     P7550  @ 2.26GHz
+[02/07 12:32:31] ... Processor Speed : 2255 MHz
+[02/07 12:32:31] ... Processor 1 :
+[02/07 12:32:31] ... Processor Type : Intel(R) Core(TM)2 Duo CPU     P7550  @ 2.26GHz
+[02/07 12:32:31] ... Processor Speed : 2255 MHz
+[02/07 12:32:31] ... Display Settings : 1280 x 800, 32 bits 60htz
+[02/07 12:32:31] ... OSVersion : Microsoft Windows Seven Service Pack 1
+[02/07 12:32:31] ... Plugin Version release : 2.1.5.7
+[02/07 12:32:31] !!! Unable to handle Joypad : window must be attached first
+[02/07 12:32:32] ... Loading file://main.stk
+[02/07 12:32:32] ... Primary Display Adapter : NVIDIA GeForce 9400M        
+[02/07 12:32:32] ... Current Display Mode : 1280 x 800
+[02/07 12:32:32] ... --------------------------------------------
+[02/07 12:32:32] ... Valid Display Modes :
+[02/07 12:32:32] ... 00) 640 x 480
+[02/07 12:32:32] ... 01) 720 x 480
+[02/07 12:32:32] ... 02) 720 x 576
+[02/07 12:32:32] ... 03) 800 x 600
+[02/07 12:32:32] ... 04) 1024 x 768
+[02/07 12:32:32] ... 05) 1280 x 720
+[02/07 12:32:32] ... 06) 1280 x 768
+[02/07 12:32:32] ... 07) 1280 x 800
+[02/07 12:32:32] ... Using 4x MultiSampling
+[02/07 12:32:32] ... --------------------------------------------
+[02/07 12:32:32] ... Created window render target : 1280x800
+[02/07 12:32:32] ... --------------------------------------------
+[02/07 12:32:32] ... Using OpenGL device driver
+[02/07 12:32:32] ... --------------------------------------------
+[02/07 12:32:32] ... --------------------------------------------
+[02/07 12:32:32] ... GL Vendor : NVIDIA Corporation
+[02/07 12:32:32] ... GL Device : GeForce 9400M/PCI/SSE2
+[02/07 12:32:32] ... GL Driver : 3.3.0
+[02/07 12:32:32] ... --------------------------------------------
+[02/07 12:32:32] ... GL Extensions :
+[02/07 12:32:32] ... --------------------------------------------
+[02/07 12:32:32] ... GL Extension Found : GL_ARB_multitexture
+[02/07 12:32:32] ... GL Extension Found : GL_ARB_texture_env_combine
+[02/07 12:32:32] ... GL Extension Found : GL_ARB_texture_env_add
+[02/07 12:32:32] ... WGL Extension Found : WGL_ARB_pixel_format
+[02/07 12:32:32] ... GL Extension Found : GL_EXT_draw_range_elements
+[02/07 12:32:32] ... GL Extension Found : GL_EXT_texture_edge_clamp
+[02/07 12:32:32] ... GL Extension Found : GL_ARB_texture_border_clamp
+[02/07 12:32:32] ... GL Extension Found : GL_ARB_texture_mirrored_repeat
+[02/07 12:32:32] ... GL Extension Found : GL_ARB_texture_compression
+[02/07 12:32:32] ... GL Extension Found : GL_EXT_texture_compression_s3tc
+[02/07 12:32:32] ... GL Extension Found : GL_EXT_bgra
+[02/07 12:32:32] !!! GL Extension Not Found : GL_APPLE_packed_pixels
+[02/07 12:32:32] ... GL Extension Found : GL_EXT_packed_pixels
+[02/07 12:32:32] ... GL Extension Found : GL_ARB_texture_cube_map
+[02/07 12:32:32] ... GL Extension Found : GL_ARB_texture_rectangle
+[02/07 12:32:32] ... GL Extension Found : GL_EXT_texture_lod_bias
+[02/07 12:32:32] ... GL Extension Found : GL_ARB_pixel_buffer_object
+[02/07 12:32:32] ... GL Extension Found : GL_ARB_vertex_buffer_object
+[02/07 12:32:32] ... GL Extension Found : GL_ARB_vertex_program
+[02/07 12:32:32] ... GL Extension Found : GL_ARB_fragment_program
+[02/07 12:32:32] ... GL Extension Found : GL_EXT_gpu_program_parameters
+[02/07 12:32:32] ... GL Extension Found : GL_ARB_depth_texture
+[02/07 12:32:32] ... GL Extension Found : GL_ARB_shadow
+[02/07 12:32:32] ... GL Extension Found : GL_ARB_fragment_program_shadow
+[02/07 12:32:32] ... GL Extension Found : GL_SGIS_generate_mipmap
+[02/07 12:32:32] ... GL Extension Found : GL_EXT_framebuffer_object
+[02/07 12:32:32] ... GL Extension Found : GL_EXT_framebuffer_blit
+[02/07 12:32:32] ... GL Extension Found : GL_EXT_texture_filter_anisotropic
+[02/07 12:32:32] ... GL Extension Found : GL_ARB_occlusion_query
+[02/07 12:32:32] ... GL Extension Found : GL_ARB_draw_buffers
+[02/07 12:32:32] ... WGL Extension Found : WGL_EXT_swap_control
+[02/07 12:32:32] ... WGL Extension Found : WGL_ARB_pixel_format
+[02/07 12:32:32] ... WGL Extension Found : WGL_ARB_multisample
+[02/07 12:32:32] ... WGL Extension Found : WGL_ARB_pbuffer
+[02/07 12:32:32] ... WGL Extension Found : WGL_ARB_render_texture
+[02/07 12:32:32] ... WGL Extension Found : WGL_NV_render_texture_rectangle
+[02/07 12:32:32] ... WGL Extension Found : WGL_NV_render_depth_texture
+[02/07 12:32:32] ... GL Extension Found : GL_ARB_texture_float
+[02/07 12:32:32] ... GL Extension Found : GL_ARB_texture_env_crossbar
+[02/07 12:32:32] !!! GL Extension Not Found : GL_ATI_envmap_bumpmap
+[02/07 12:32:32] !!! GL Extension Not Found : GL_ATI_meminfo
+[02/07 12:32:32] !!! GL Extension Not Found : GL_AMD_performance_monitor
+[02/07 12:32:32] ... --------------------------------------------
+[02/07 12:32:32] ... GPU Max Capabilities :
+[02/07 12:32:32] ... --------------------------------------------
+[02/07 12:32:32] ... GPU Max Texture Units : 4 ( 4 recommended ).
+[02/07 12:32:32] ... GPU Max Hardware Lights : 8
+[02/07 12:32:32] ... GPU Max Draw Buffers : 8
+[02/07 12:32:32] ... --------------------------------------------
+[02/07 12:32:32] ... GPU Max Texture Size : 8192 ( 8192 rectangles, 8192 cubemaps )
+[02/07 12:32:32] ... GPU Max Texture Anisotropy : 16
+[02/07 12:32:32] ... GPU Max Point Size : 63
+[02/07 12:32:32] ... GPU Min Line Width : 0.50
+[02/07 12:32:32] ... GPU Max Line Width : 10.00
+[02/07 12:32:32] ... GPU Max Elements Vertices : 1048576
+[02/07 12:32:32] ... GPU Max Elements Indices : 1048576
+[02/07 12:32:32] ... --------------------------------------------
+[02/07 12:32:32] ... GPU Max Vertex Program Instructions : 16384
+[02/07 12:32:32] ... GPU Max Vertex Program Temporaries : 4096
+[02/07 12:32:32] ... GPU Max Vertex Program Parameters : 1024 ( 1024 local, 256 env )
+[02/07 12:32:32] ... GPU Max Vertex Program Attributes : 16
+[02/07 12:32:32] ... GPU Max Vertex Program Address Registers : 2
+[02/07 12:32:32] ... --------------------------------------------
+[02/07 12:32:32] ... GPU Max Fragment Program Instructions : 16384
+[02/07 12:32:32] ... GPU Max Fragment Program TEX Instructions : 16384
+[02/07 12:32:32] ... GPU Max Fragment Program TEX Indirections : 16384
+[02/07 12:32:32] ... GPU Max Fragment Program ALU Instructions : 16384
+[02/07 12:32:32] ... GPU Max Fragment Program Temporaries : 4096
+[02/07 12:32:32] ... GPU Max Fragment Program Parameters : 1024 ( 512 local, 256 env )
+[02/07 12:32:32] ... GPU Max Fragment Program Attributes : 16
+[02/07 12:32:32] ... GPU Max Fragment Program Texture Coords : 8
+[02/07 12:32:32] ... GPU Max Fragment Program Image Units : 8
+[02/07 12:32:32] ... --------------------------------------------
+[02/07 12:32:32] ... Created Bloom Textures : 640x400, 320x200, 80x50
+[02/07 12:32:32] ... Graphic device initialized !
+[02/07 12:32:32] ... Switching from windowed 1280x800 at (0,0) to fullscreen 1280x800 (window=0x00110300, parent=00000000)
+[02/07 12:32:32] !!! No Wiimote device found.
+[02/07 12:32:33] ... --------------------------------------------
+[02/07 12:32:33] ... SND Driver Vendor : Creative Labs Inc.
+[02/07 12:32:33] ... SND Driver : Software
+[02/07 12:32:33] ... SND Driver Version : 1.1
+[02/07 12:32:33] ... SND Output default specifier : Generic Software
+[02/07 12:32:33] ... SND Capture default specifier : Micrófono (Cirrus Logic CS4206A
+[02/07 12:32:33] ... --------------------------------------------
+[02/07 12:32:33] ... Found entry for : main
+[02/07 12:32:33] ... file://main.stk loaded
+[02/07 12:32:33] ... Unregistered All AIModels
+[02/07 12:32:33] !!! Trying to load resource file 'aiMain' which has been saved in a more recent format
+[02/07 12:32:33] ... Loaded game 'main'
+[02/07 12:32:33] ... Created player 0
+[02/07 12:32:33] ... Registered AIModel 'aiMain'
+[02/07 12:32:34] ... extern onReady
+[02/07 12:32:36] ... extern onSwapShowCam
+[02/07 12:32:37] ... Resizing window from 1280x800 to 640x480
+[02/07 12:32:37] ... Created Bloom Textures : 320x240, 160x120, 40x30
+[02/07 12:32:37] ... extern onExit
+[02/07 12:37:03] ... Closed PAK 'main.stk'
+[02/07 12:37:03] ... Destroyed player 0
+[02/07 12:37:03] ... Average FPS : 17.858069
+[02/07 12:37:03] ... Unregistered AIModel 'aiMain'
+[02/07 12:37:03] ... Unregistered All AIModels

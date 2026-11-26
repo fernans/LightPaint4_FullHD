@@ -1,0 +1,18 @@
+
+
+
+
+
+
+
+function holaMain.onInit()
+
+
+
+
+
+
+application.setCurrentUserScene("hola")
+
+
+end

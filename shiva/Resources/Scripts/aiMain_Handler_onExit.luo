@@ -1,0 +1,16 @@
+
+
+
+
+
+
+
+function aiMain.onExit()
+
+
+
+
+
+log.message("extern onExit")
+
+end

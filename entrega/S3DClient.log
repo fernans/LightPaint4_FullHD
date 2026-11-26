@@ -1,0 +1,401 @@
+[03/07 12:30:19] ... Processor 0 :
+[03/07 12:30:19] ... Processor Type : Intel(R) Core(TM)2 Duo CPU     P7550  @ 2.26GHz
+[03/07 12:30:19] ... Processor Speed : 2255 MHz
+[03/07 12:30:19] ... Processor 1 :
+[03/07 12:30:19] ... Processor Type : Intel(R) Core(TM)2 Duo CPU     P7550  @ 2.26GHz
+[03/07 12:30:19] ... Processor Speed : 2255 MHz
+[03/07 12:30:19] ... Display Settings : 1280 x 800, 32 bits 60htz
+[03/07 12:30:19] ... OSVersion : Microsoft Windows Seven Service Pack 1
+[03/07 12:30:19] ... Plugin Version release : 2.1.9.8
+[03/07 12:30:19] ... --------------------------------------------
+[03/07 12:30:19] ... Scanning for game controllers:
+[03/07 12:30:19] ... --------------------------------------------
+[03/07 12:30:19] !!! No Wiimote device found.
+[03/07 12:30:19] ... --------------------------------------------
+[03/07 12:30:19] ... Load cache header from file : C:\DATOS\Proyectos\cubensis\LightPaint4_FullHD\entrega\S3DStartup.stk
+[03/07 12:30:19] ... Loading file://C:\DATOS\Proyectos\cubensis\LightPaint4_FullHD\entrega\S3DStartup.stk
+[03/07 12:30:19] ... --------------------------------------------
+[03/07 12:30:19] ... Engine build    : 20120109.030812
+[03/07 12:30:19] ... --------------------------------------------
+[03/07 12:30:19] ... Size of bool    : 1
+[03/07 12:30:19] ... Size of float   : 4
+[03/07 12:30:19] ... Size of uint8   : 1
+[03/07 12:30:19] ... Size of uint16  : 2
+[03/07 12:30:19] ... Size of uint32  : 4
+[03/07 12:30:19] ... Size of uint64  : 8
+[03/07 12:30:19] ... Size of uintptr : 4
+[03/07 12:30:19] ... --------------------------------------------
+[03/07 12:30:19] ... Support SSE     : 1
+[03/07 12:30:19] ... Support VFP     : 0
+[03/07 12:30:19] ... Support VFPU    : 0
+[03/07 12:30:19] ... Support NEON    : 0
+[03/07 12:30:19] ... --------------------------------------------
+[03/07 12:30:19] ... Primary display adapter : NVIDIA GeForce 9400M        
+[03/07 12:30:19] ... Primary display adapter memory size : 256Mb
+[03/07 12:30:19] ... Current display mode : 1280 x 800
+[03/07 12:30:19] ... Desired display mode : 1024 x 768
+[03/07 12:30:19] ... Desired multisampling taps : 0
+[03/07 12:30:19] ... --------------------------------------------
+[03/07 12:30:19] ... Valid display modes :
+[03/07 12:30:19] ... 00) 640 x 480
+[03/07 12:30:19] ... 01) 720 x 480
+[03/07 12:30:19] ... 02) 720 x 576
+[03/07 12:30:19] ... 03) 800 x 600
+[03/07 12:30:19] ... 04) 1024 x 768
+[03/07 12:30:19] ... 05) 1280 x 720
+[03/07 12:30:19] ... 06) 1280 x 768
+[03/07 12:30:19] ... 07) 1280 x 800
+[03/07 12:30:19] ... --------------------------------------------
+[03/07 12:30:19] ... Created window render target : 1024x768
+[03/07 12:30:19] ... --------------------------------------------
+[03/07 12:30:19] ... Using OpenGL device driver
+[03/07 12:30:19] ... --------------------------------------------
+[03/07 12:30:19] ... --------------------------------------------
+[03/07 12:30:19] ... Surface R bits : 8
+[03/07 12:30:19] ... Surface G bits : 8
+[03/07 12:30:19] ... Surface B bits : 8
+[03/07 12:30:19] ... Surface A bits : 8
+[03/07 12:30:19] ... Surface Z bits : 24
+[03/07 12:30:19] ... Surface S bits : 8
+[03/07 12:30:19] ... --------------------------------------------
+[03/07 12:30:19] ... GL Vendor : NVIDIA Corporation
+[03/07 12:30:19] ... GL Device : GeForce 9400M/PCI/SSE2
+[03/07 12:30:19] ... GL Driver : 3.3.0
+[03/07 12:30:19] ... --------------------------------------------
+[03/07 12:30:19] ... GL Extensions :
+[03/07 12:30:19] ... --------------------------------------------
+[03/07 12:30:19] ... GL Extension Found : GL_ARB_multitexture
+[03/07 12:30:19] ... GL Extension Found : GL_ARB_texture_env_combine
+[03/07 12:30:19] ... GL Extension Found : GL_ARB_texture_env_add
+[03/07 12:30:19] ... WGL Extension Found : WGL_ARB_pixel_format
+[03/07 12:30:19] ... GL Extension Found : GL_EXT_draw_range_elements
+[03/07 12:30:19] ... GL Extension Found : GL_EXT_texture_edge_clamp
+[03/07 12:30:19] ... GL Extension Found : GL_ARB_texture_border_clamp
+[03/07 12:30:19] ... GL Extension Found : GL_ARB_texture_mirrored_repeat
+[03/07 12:30:19] ... GL Extension Found : GL_ARB_texture_compression
+[03/07 12:30:19] ... GL Extension Found : GL_EXT_texture_compression_s3tc
+[03/07 12:30:19] ... GL Extension Found : GL_EXT_bgra
+[03/07 12:30:19] !!! GL Extension Not Found : GL_APPLE_packed_pixels
+[03/07 12:30:19] ... GL Extension Found : GL_EXT_packed_pixels
+[03/07 12:30:19] ... GL Extension Found : GL_ARB_texture_cube_map
+[03/07 12:30:19] ... GL Extension Found : GL_ARB_texture_rectangle
+[03/07 12:30:19] ... GL Extension Found : GL_EXT_texture_lod_bias
+[03/07 12:30:19] ... GL Extension Found : GL_ARB_pixel_buffer_object
+[03/07 12:30:19] ... GL Extension Found : GL_ARB_vertex_buffer_object
+[03/07 12:30:19] ... GL Extension Found : GL_ARB_vertex_program
+[03/07 12:30:19] ... GL Extension Found : GL_ARB_fragment_program
+[03/07 12:30:19] ... GL Extension Found : GL_EXT_gpu_program_parameters
+[03/07 12:30:19] ... GL Extension Found : GL_ARB_depth_texture
+[03/07 12:30:19] ... GL Extension Found : GL_ARB_shadow
+[03/07 12:30:19] ... GL Extension Found : GL_ARB_fragment_program_shadow
+[03/07 12:30:19] ... GL Extension Found : GL_SGIS_generate_mipmap
+[03/07 12:30:19] ... GL Extension Found : GL_EXT_framebuffer_object
+[03/07 12:30:19] ... GL Extension Found : GL_EXT_framebuffer_blit
+[03/07 12:30:19] ... GL Extension Found : GL_EXT_texture_filter_anisotropic
+[03/07 12:30:19] ... GL Extension Found : GL_ARB_occlusion_query
+[03/07 12:30:19] ... GL Extension Found : GL_ARB_draw_buffers
+[03/07 12:30:19] ... GL Extension Found : GL_EXT_blend_func_separate
+[03/07 12:30:19] ... WGL Extension Found : WGL_EXT_swap_control
+[03/07 12:30:19] ... WGL Extension Found : WGL_ARB_pixel_format
+[03/07 12:30:19] ... WGL Extension Found : WGL_ARB_multisample
+[03/07 12:30:19] ... WGL Extension Found : WGL_ARB_pbuffer
+[03/07 12:30:19] ... WGL Extension Found : WGL_ARB_render_texture
+[03/07 12:30:19] ... WGL Extension Found : WGL_NV_render_texture_rectangle
+[03/07 12:30:19] ... WGL Extension Found : WGL_NV_render_depth_texture
+[03/07 12:30:19] ... GL Extension Found : GL_ARB_texture_float
+[03/07 12:30:19] ... GL Extension Found : GL_ARB_texture_env_crossbar
+[03/07 12:30:19] !!! GL Extension Not Found : GL_ATI_envmap_bumpmap
+[03/07 12:30:19] ... GL Extension Found : NVX_gpu_memory_info
+[03/07 12:30:19] !!! GL Extension Not Found : GL_ATI_meminfo
+[03/07 12:30:19] !!! GL Extension Not Found : GL_AMD_performance_monitor
+[03/07 12:30:19] ... --------------------------------------------
+[03/07 12:30:19] ... GPU Max Capabilities :
+[03/07 12:30:19] ... --------------------------------------------
+[03/07 12:30:19] ... GPU Max Texture Units : 4 ( 4 recommended ).
+[03/07 12:30:19] ... GPU Max Hardware Lights : 8
+[03/07 12:30:19] ... GPU Max Draw Buffers : 8
+[03/07 12:30:19] ... --------------------------------------------
+[03/07 12:30:19] ... GPU Max Texture Size : 8192 ( 8192 rectangles, 8192 cubemaps )
+[03/07 12:30:19] ... GPU Max Texture Anisotropy : 16
+[03/07 12:30:19] ... GPU Max Texture Mipmap Bias : 15.00
+[03/07 12:30:19] ... GPU Max Point Size : 63
+[03/07 12:30:19] ... GPU Min Line Width : 0.50
+[03/07 12:30:19] ... GPU Max Line Width : 10.00
+[03/07 12:30:19] ... GPU Max Elements Vertices : 1048576
+[03/07 12:30:19] ... GPU Max Elements Indices : 1048576
+[03/07 12:30:19] ... GPU Max Query Counter Bits : 32
+[03/07 12:30:19] ... --------------------------------------------
+[03/07 12:30:19] ... GPU Max Vertex Program Instructions : 16384
+[03/07 12:30:19] ... GPU Max Vertex Program Temporaries : 4096
+[03/07 12:30:19] ... GPU Max Vertex Program Parameters : 1024 ( 1024 local, 256 env )
+[03/07 12:30:19] ... GPU Max Vertex Program Attributes : 16
+[03/07 12:30:19] ... GPU Max Vertex Program Address Registers : 2
+[03/07 12:30:19] ... --------------------------------------------
+[03/07 12:30:19] ... GPU Max Fragment Program Instructions : 16384
+[03/07 12:30:19] ... GPU Max Fragment Program TEX Instructions : 16384
+[03/07 12:30:19] ... GPU Max Fragment Program TEX Indirections : 16384
+[03/07 12:30:19] ... GPU Max Fragment Program ALU Instructions : 16384
+[03/07 12:30:19] ... GPU Max Fragment Program Temporaries : 4096
+[03/07 12:30:19] ... GPU Max Fragment Program Parameters : 1024 ( 512 local, 256 env )
+[03/07 12:30:19] ... GPU Max Fragment Program Attributes : 16
+[03/07 12:30:19] ... GPU Max Fragment Program Texture Coords : 8
+[03/07 12:30:19] ... GPU Max Fragment Program Image Units : 8
+[03/07 12:30:19] ... --------------------------------------------
+[03/07 12:30:19] ... Graphic device initialized !
+[03/07 12:30:20] ... --------------------------------------------
+[03/07 12:30:20] ... SND Driver Vendor : Creative Labs Inc.
+[03/07 12:30:20] ... SND Driver : Software
+[03/07 12:30:20] ... SND Driver Version : 1.1
+[03/07 12:30:20] ... SND Output default specifier : Generic Software
+[03/07 12:30:20] ... SND Capture default specifier : Micrófono (Cirrus Logic CS4206A
+[03/07 12:30:20] ... --------------------------------------------
+[03/07 12:30:20] ... SND ASA Support : No
+[03/07 12:30:20] ... SND EFX Support : No
+[03/07 12:30:20] ... SND EAX 2.0 Support : Yes
+[03/07 12:30:20] ... SND EAX 3.0 Support : No
+[03/07 12:30:20] ... SND EAX 4.0 Support : No
+[03/07 12:30:20] ... SND EAX 5.0 Support : No
+[03/07 12:30:20] ... Found entry for : loading
+[03/07 12:30:20] ... file://C:\DATOS\Proyectos\cubensis\LightPaint4_FullHD\entrega\S3DStartup.stk loaded
+[03/07 12:30:20] ... Unregistered all AIModels
+[03/07 12:30:20] ... Reinitialized Lua
+[03/07 12:30:20] ... Registered scripting packages
+[03/07 12:30:20] ... Registered 1443 native API functions
+[03/07 12:30:20] ... Loading game 'loading'
+[03/07 12:30:20] ... Loaded game 'loading' in 0.0s (memory used: 5275122)
+[03/07 12:30:20] ... Application Pack Path : C:/DATOS/Proyectos/cubensis/LightPaint4_FullHD/entrega/ (from file://C:\DATOS\Proyectos\cubensis\LightPaint4_FullHD\entrega\S3DStartup.stk)
+[03/07 12:30:20] ... Unregistered all AIModels
+[03/07 12:30:20] ... Reinitialized Lua
+[03/07 12:30:20] ... Registered scripting packages
+[03/07 12:30:20] ... Registered AIModel 'MainAI'
+[03/07 12:30:20] ... Found 0 statically linked native plugin
+[03/07 12:30:20] ... Created player 0
+[03/07 12:30:20] ... Client option: CacheSize = 100
+[03/07 12:30:20] ... <S3DStartUp><VE i="0" n="Startup"><V t="2" n="S3DStartUpOptions.PackURI">file://C:\DATOS\Proyectos\cubensis\LightPaint4_FullHD\entrega\S3DOptions.stk</V><V t="2" n="S3DStartUpOptions.ConfigURI">none</V></VE></S3DStartUp>
+[03/07 12:30:20] ... Load cache header from file : C:\DATOS\Proyectos\cubensis\LightPaint4_FullHD\entrega\S3DOptions.stk
+[03/07 12:30:21] !!! hud.callAction : action '_.Hide' already running
+[03/07 12:30:21] !!! hud.callAction : action '_.Hide' already running
+[03/07 12:30:21] !!! hud.callAction : action '_.Hide' already running
+[03/07 12:30:21] !!! hud.callAction : action '_.Hide' already running
+[03/07 12:30:21] !!! hud.callAction : action '_.Hide' already running
+[03/07 12:30:21] !!! hud.callAction : action '_.Hide' already running
+[03/07 12:30:21] !!! hud.callAction : action '_.Hide' already running
+[03/07 12:30:21] !!! hud.callAction : action '_.Hide' already running
+[03/07 12:30:21] !!! hud.callAction : action '_.Hide' already running
+[03/07 12:30:21] !!! hud.callAction : action '_.Hide' already running
+[03/07 12:30:21] !!! hud.callAction : action '_.Hide' already running
+[03/07 12:30:21] !!! hud.callAction : action '_.Hide' already running
+[03/07 12:30:21] !!! hud.callAction : action '_.Hide' already running
+[03/07 12:30:21] !!! hud.callAction : action '_.Hide' already running
+[03/07 12:30:21] !!! hud.callAction : action '_.Hide' already running
+[03/07 12:30:21] !!! hud.callAction : action '_.Hide' already running
+[03/07 12:30:21] !!! hud.callAction : action '_.Hide' already running
+[03/07 12:30:21] !!! hud.callAction : action '_.Hide' already running
+[03/07 12:30:21] !!! hud.callAction : action '_.Hide' already running
+[03/07 12:30:21] !!! hud.callAction : action '_.Hide' already running
+[03/07 12:30:21] !!! hud.callAction : action '_.Hide' already running
+[03/07 12:30:21] !!! hud.callAction : action '_.Hide' already running
+[03/07 12:30:21] !!! hud.callAction : action '_.Hide' already running
+[03/07 12:30:21] !!! hud.callAction : action '_.Hide' already running
+[03/07 12:30:21] !!! hud.callAction : action '_.Hide' already running
+[03/07 12:30:21] !!! hud.callAction : action '_.Hide' already running
+[03/07 12:30:21] !!! hud.callAction : action '_.Hide' already running
+[03/07 12:30:21] !!! hud.callAction : action '_.Hide' already running
+[03/07 12:30:21] !!! hud.callAction : action '_.Hide' already running
+[03/07 12:30:21] !!! hud.callAction : action '_.Hide' already running
+[03/07 12:30:21] !!! hud.callAction : action '_.Hide' already running
+[03/07 12:30:21] !!! hud.callAction : action '_.Hide' already running
+[03/07 12:30:21] !!! hud.callAction : action '_.Hide' already running
+[03/07 12:30:21] !!! hud.callAction : action '_.Hide' already running
+[03/07 12:30:21] !!! hud.callAction : action '_.Hide' already running
+[03/07 12:30:21] !!! hud.callAction : action '_.Hide' already running
+[03/07 12:30:21] !!! hud.callAction : action '_.Hide' already running
+[03/07 12:30:21] !!! hud.callAction : action '_.Hide' already running
+[03/07 12:30:21] !!! hud.callAction : action '_.Hide' already running
+[03/07 12:30:21] !!! hud.callAction : action '_.Hide' already running
+[03/07 12:30:21] !!! hud.callAction : action '_.Hide' already running
+[03/07 12:30:21] !!! hud.callAction : action '_.Hide' already running
+[03/07 12:30:21] !!! hud.callAction : action '_.Hide' already running
+[03/07 12:30:21] !!! hud.callAction : action '_.Hide' already running
+[03/07 12:30:21] !!! hud.callAction : action '_.Hide' already running
+[03/07 12:30:21] !!! hud.callAction : action '_.Hide' already running
+[03/07 12:30:21] !!! hud.callAction : action '_.Hide' already running
+[03/07 12:30:21] !!! hud.callAction : action '_.Hide' already running
+[03/07 12:30:21] !!! hud.callAction : action '_.Hide' already running
+[03/07 12:30:21] !!! hud.callAction : action '_.Hide' already running
+[03/07 12:30:21] !!! hud.callAction : action '_.Hide' already running
+[03/07 12:30:21] !!! hud.callAction : action '_.Hide' already running
+[03/07 12:30:21] !!! hud.callAction : action '_.Hide' already running
+[03/07 12:30:21] !!! hud.callAction : action '_.Hide' already running
+[03/07 12:30:21] !!! hud.callAction : action '_.Hide' already running
+[03/07 12:30:21] !!! hud.callAction : action '_.Hide' already running
+[03/07 12:30:21] !!! hud.callAction : action '_.Hide' already running
+[03/07 12:30:21] !!! hud.callAction : action '_.Hide' already running
+[03/07 12:30:21] !!! hud.callAction : action '_.Hide' already running
+[03/07 12:30:21] !!! hud.callAction : action '_.Hide' already running
+[03/07 12:30:21] !!! hud.callAction : action '_.Hide' already running
+[03/07 12:30:21] !!! hud.callAction : action '_.Hide' already running
+[03/07 12:30:21] !!! hud.callAction : action '_.Hide' already running
+[03/07 12:30:21] !!! hud.callAction : action '_.Hide' already running
+[03/07 12:30:21] !!! hud.callAction : action '_.Hide' already running
+[03/07 12:30:21] !!! hud.callAction : action '_.Hide' already running
+[03/07 12:30:21] !!! hud.callAction : action '_.Hide' already running
+[03/07 12:30:21] !!! hud.callAction : action '_.Hide' already running
+[03/07 12:30:21] !!! hud.callAction : action '_.Hide' already running
+[03/07 12:30:21] !!! hud.callAction : action '_.Hide' already running
+[03/07 12:30:21] !!! hud.callAction : action '_.Hide' already running
+[03/07 12:30:21] !!! hud.callAction : action '_.Hide' already running
+[03/07 12:30:21] !!! hud.callAction : action '_.Hide' already running
+[03/07 12:30:21] !!! hud.callAction : action '_.Hide' already running
+[03/07 12:30:21] !!! hud.callAction : action '_.Hide' already running
+[03/07 12:30:21] !!! hud.callAction : action '_.Hide' already running
+[03/07 12:30:21] !!! hud.callAction : action '_.Hide' already running
+[03/07 12:30:21] !!! hud.callAction : action '_.Hide' already running
+[03/07 12:30:21] !!! hud.callAction : action '_.Hide' already running
+[03/07 12:30:21] !!! hud.callAction : action '_.Hide' already running
+[03/07 12:30:21] !!! hud.callAction : action '_.Hide' already running
+[03/07 12:30:21] !!! hud.callAction : action '_.Hide' already running
+[03/07 12:30:21] !!! hud.callAction : action '_.Hide' already running
+[03/07 12:30:21] !!! hud.callAction : action '_.Hide' already running
+[03/07 12:30:21] !!! hud.callAction : action '_.Hide' already running
+[03/07 12:30:21] !!! hud.callAction : action '_.Hide' already running
+[03/07 12:30:21] !!! hud.callAction : action '_.Hide' already running
+[03/07 12:30:21] !!! hud.callAction : action '_.Hide' already running
+[03/07 12:30:21] !!! hud.callAction : action '_.Hide' already running
+[03/07 12:30:21] !!! hud.callAction : action '_.Hide' already running
+[03/07 12:30:21] !!! hud.callAction : action '_.Hide' already running
+[03/07 12:30:21] !!! hud.callAction : action '_.Hide' already running
+[03/07 12:30:21] !!! hud.callAction : action '_.Hide' already running
+[03/07 12:30:21] !!! hud.callAction : action '_.Hide' already running
+[03/07 12:30:21] !!! hud.callAction : action '_.Hide' already running
+[03/07 12:30:21] !!! hud.callAction : action '_.Hide' already running
+[03/07 12:30:21] !!! hud.callAction : action '_.Hide' already running
+[03/07 12:30:21] !!! hud.callAction : action '_.Hide' already running
+[03/07 12:30:21] !!! hud.callAction : action '_.Hide' already running
+[03/07 12:30:21] !!! hud.callAction : action '_.Hide' already running
+[03/07 12:30:21] !!! hud.callAction : action '_.Hide' already running
+[03/07 12:30:21] !!! hud.callAction : action '_.Hide' already running
+[03/07 12:30:21] !!! hud.callAction : action '_.Hide' already running
+[03/07 12:30:21] !!! hud.callAction : action '_.Hide' already running
+[03/07 12:30:21] !!! hud.callAction : action '_.Hide' already running
+[03/07 12:30:21] !!! hud.callAction : action '_.Hide' already running
+[03/07 12:30:21] !!! hud.callAction : action '_.Hide' already running
+[03/07 12:30:21] !!! hud.callAction : action '_.Hide' already running
+[03/07 12:30:21] !!! hud.callAction : action '_.Hide' already running
+[03/07 12:30:21] !!! hud.callAction : action '_.Hide' already running
+[03/07 12:30:21] !!! hud.callAction : action '_.Hide' already running
+[03/07 12:30:21] !!! hud.callAction : action '_.Hide' already running
+[03/07 12:30:21] !!! hud.callAction : action '_.Hide' already running
+[03/07 12:30:21] !!! hud.callAction : action '_.Hide' already running
+[03/07 12:30:21] !!! hud.callAction : action '_.Hide' already running
+[03/07 12:30:21] !!! hud.callAction : action '_.Hide' already running
+[03/07 12:30:21] !!! hud.callAction : action '_.Hide' already running
+[03/07 12:30:21] !!! hud.callAction : action '_.Hide' already running
+[03/07 12:30:21] !!! hud.callAction : action '_.Hide' already running
+[03/07 12:30:21] !!! hud.callAction : action '_.Hide' already running
+[03/07 12:30:21] !!! hud.callAction : action '_.Hide' already running
+[03/07 12:30:21] !!! hud.callAction : action '_.Hide' already running
+[03/07 12:30:21] !!! hud.callAction : action '_.Hide' already running
+[03/07 12:30:21] !!! hud.callAction : action '_.Hide' already running
+[03/07 12:30:21] !!! hud.callAction : action '_.Hide' already running
+[03/07 12:30:21] !!! hud.callAction : action '_.Hide' already running
+[03/07 12:30:21] !!! hud.callAction : action '_.Hide' already running
+[03/07 12:30:21] !!! hud.callAction : action '_.Hide' already running
+[03/07 12:30:21] !!! hud.callAction : action '_.Hide' already running
+[03/07 12:30:21] !!! hud.callAction : action '_.Hide' already running
+[03/07 12:30:21] !!! hud.callAction : action '_.Hide' already running
+[03/07 12:30:21] !!! hud.callAction : action '_.Hide' already running
+[03/07 12:30:21] !!! hud.callAction : action '_.Hide' already running
+[03/07 12:30:21] !!! hud.callAction : action '_.Hide' already running
+[03/07 12:30:21] !!! hud.callAction : action '_.Hide' already running
+[03/07 12:30:21] !!! hud.callAction : action '_.Hide' already running
+[03/07 12:30:21] !!! hud.callAction : action '_.Hide' already running
+[03/07 12:30:21] !!! hud.callAction : action '_.Hide' already running
+[03/07 12:30:21] !!! hud.callAction : action '_.Hide' already running
+[03/07 12:30:21] !!! hud.callAction : action '_.Hide' already running
+[03/07 12:30:21] !!! hud.callAction : action '_.Hide' already running
+[03/07 12:30:21] !!! hud.callAction : action '_.Hide' already running
+[03/07 12:30:21] !!! hud.callAction : action '_.Hide' already running
+[03/07 12:30:21] !!! hud.callAction : action '_.Hide' already running
+[03/07 12:30:21] !!! hud.callAction : action '_.Hide' already running
+[03/07 12:30:21] !!! hud.callAction : action '_.Hide' already running
+[03/07 12:30:21] !!! hud.callAction : action '_.Hide' already running
+[03/07 12:30:21] !!! hud.callAction : action '_.Hide' already running
+[03/07 12:30:21] !!! hud.callAction : action '_.Hide' already running
+[03/07 12:30:21] !!! hud.callAction : action '_.Hide' already running
+[03/07 12:30:21] !!! hud.callAction : action '_.Hide' already running
+[03/07 12:30:21] !!! hud.callAction : action '_.Hide' already running
+[03/07 12:30:21] !!! hud.callAction : action '_.Hide' already running
+[03/07 12:30:21] !!! hud.callAction : action '_.Hide' already running
+[03/07 12:30:21] !!! hud.callAction : action '_.Hide' already running
+[03/07 12:30:21] !!! hud.callAction : action '_.Hide' already running
+[03/07 12:30:21] !!! hud.callAction : action '_.Hide' already running
+[03/07 12:30:21] !!! hud.callAction : action '_.Hide' already running
+[03/07 12:30:21] !!! hud.callAction : action '_.Hide' already running
+[03/07 12:30:21] !!! hud.callAction : action '_.Hide' already running
+[03/07 12:30:21] !!! hud.callAction : action '_.Hide' already running
+[03/07 12:30:21] !!! hud.callAction : action '_.Hide' already running
+[03/07 12:30:21] !!! hud.callAction : action '_.Hide' already running
+[03/07 12:30:21] !!! hud.callAction : action '_.Hide' already running
+[03/07 12:30:21] !!! hud.callAction : action '_.Hide' already running
+[03/07 12:30:21] ... Sent application message: onApplicationWillQuit to user: 0
+[03/07 12:30:21] ... Destroyed player 0
+[03/07 12:30:21] ... Unregistered AIModel 'MainAI'
+[03/07 12:30:21] ... Unregistered all AIModels
+[03/07 12:30:21] ... Reinitialized Lua
+[03/07 12:30:21] ... Registered scripting packages
+[03/07 12:30:21] ... Registered AIModel 'MainAI'
+[03/07 12:30:21] ... Average FPS : 451.221069
+[03/07 12:30:21] ... Unregistered AIModel 'MainAI'
+[03/07 12:30:21] ... Unregistered all AIModels
+[03/07 12:30:21] ... Loading file://C:\DATOS\Proyectos\cubensis\LightPaint4_FullHD\entrega\S3DOptions.stk
+[03/07 12:30:21] ... Found entry for : S3DOptions
+[03/07 12:30:21] ... file://C:\DATOS\Proyectos\cubensis\LightPaint4_FullHD\entrega\S3DOptions.stk loaded
+[03/07 12:30:21] ... Unregistered all AIModels
+[03/07 12:30:21] ... Reinitialized Lua
+[03/07 12:30:21] ... Registered scripting packages
+[03/07 12:30:21] ... Loading game 'S3DOptions'
+[03/07 12:30:21] ... Loaded game 'S3DOptions' in 0.0s (memory used: 7488836)
+[03/07 12:30:21] ... Application Pack Path : C:/DATOS/Proyectos/cubensis/LightPaint4_FullHD/entrega/ (from file://C:\DATOS\Proyectos\cubensis\LightPaint4_FullHD\entrega\S3DOptions.stk)
+[03/07 12:30:21] ... Unregistered all AIModels
+[03/07 12:30:21] ... Reinitialized Lua
+[03/07 12:30:21] ... Registered scripting packages
+[03/07 12:30:21] ... Registered AIModel 'S3DOption'
+[03/07 12:30:21] ... Found 0 statically linked native plugin
+[03/07 12:30:21] ... Created player 0
+[03/07 12:30:21] ... Client option: CacheSize = 100
+[03/07 12:30:21] ... QualityValue : 2
+[03/07 12:30:21] ... set S3DOption.VideoQuality : 2
+[03/07 12:30:21] ... S3DOption.OS = N/A
+[03/07 12:30:21] ... S3DOption.Res0 = 800x600
+[03/07 12:30:21] ... S3DOption.Res1 = 640x480
+[03/07 12:30:21] ... S3DOption.Video = N/A
+[03/07 12:30:21] ... S3DOption.Engine = N/A
+[03/07 12:30:21] ... S3DOption.Memory = N/A
+[03/07 12:30:21] ... S3DOption.AALevel = 0
+[03/07 12:30:21] ... S3DOption.Language = FR
+[03/07 12:30:21] ... S3DOption.FullWidth = 0
+[03/07 12:30:21] ... S3DOption.Processor = N/A
+[03/07 12:30:21] ... S3DOption.FullHeight = 0
+[03/07 12:30:21] ... S3DOption.MusicLevel = 80
+[03/07 12:30:21] ... S3DOption.RenderType = 2
+[03/07 12:30:21] ... S3DOption.SoundLevel = 80
+[03/07 12:30:21] ... S3DOption.PostRELevel = 0
+[03/07 12:30:21] ... S3DOption.ShadowLevel = 0
+[03/07 12:30:21] ... S3DOption.ReflectLevel = 0
+[03/07 12:30:21] ... S3DOption.VideoQuality = 2
+[03/07 12:30:21] ... S3DOption.FailSafeForced = false
+[03/07 12:30:21] ... S3DOption.EmptyCacheOnQuit = true
+[03/07 12:30:21] ... S3DOption.Message_QuitOnOK = true
+[03/07 12:30:21] ... S3DOption.Message_ClearCacheNow = false
+[03/07 12:30:27] ... Closed PAK 'C:\DATOS\Proyectos\cubensis\LightPaint4_FullHD\entrega\S3DStartup.stk'
+[03/07 12:30:27] ... Closed PAK 'C:\DATOS\Proyectos\cubensis\LightPaint4_FullHD\entrega\S3DOptions.stk'
+[03/07 12:30:27] ... Sent application message: onApplicationWillQuit to user: 0
+[03/07 12:30:27] ... Destroyed player 0
+[03/07 12:30:27] ... Unregistered AIModel 'S3DOption'
+[03/07 12:30:27] ... Unregistered all AIModels
+[03/07 12:30:27] ... Reinitialized Lua
+[03/07 12:30:27] ... Registered scripting packages
+[03/07 12:30:27] !!! Cannot open resource file './b2a8cddf/Resources/AIModels/S3DOption.aim' for load
+[03/07 12:30:27] ... Average FPS : 175.467148
+[03/07 12:30:27] ... Unregistered all AIModels

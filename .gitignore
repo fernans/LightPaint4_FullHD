@@ -1,0 +1,16 @@
+# Build artifacts (Code::Blocks / MinGW)
+bin/Release/
+obj/
+*.depend
+*.layout
+
+# Reference copies kept on disk but not published
+Copia de */
+Copia de shiva/
+Backup_old/
+
+# OS / editor junk
+.DS_Store
+Thumbs.db
+desktop.ini
+*~

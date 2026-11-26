@@ -1,0 +1,16 @@
+
+
+
+
+
+
+
+function aiMain.onClear()
+
+
+
+
+
+log.message("extern onClear")
+
+end

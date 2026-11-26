@@ -1,0 +1,24 @@
+
+
+
+
+
+
+
+function aiMain.onKeyboardKeyDown(kKeyCode)
+
+
+
+
+
+
+
+if(kKeyCode==input.kKeyC)then
+this.sendEvent("onSwapShowCam")
+elseif(kKeyCode==input.kKeySpace)then
+this.sendEvent("onClear")
+elseif(kKeyCode==input.kKeyEscape)then
+this.sendEvent("onExit")
+end
+
+end

@@ -1,0 +1,19 @@
+
+
+
+
+
+
+
+function aiMain.onSetSize(sizex,sizey)
+
+
+
+
+
+local escalaX=2048/sizex
+local escalaY=2048/sizey
+hud.setComponentSize(hud.getComponent(application.getCurrentUser(),"imagen.imagen"),escalaX*100,escalaY*100)
+
+
+end

@@ -1,0 +1,26 @@
+
+
+
+
+
+
+
+function aiMain.onInit()
+
+
+
+
+
+hud.setCursorVisible(application.getCurrentUser(),false)
+hud.newTemplateInstance(application.getCurrentUser(),"Imagen","imagen")
+
+user.postEvent(application.getCurrentUser(),1,"aiMain","onReady")
+
+
+
+
+
+
+
+
+end
